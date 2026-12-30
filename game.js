@@ -424,7 +424,7 @@
     if (!b) return;
     const bw = Math.min(Math.max(170, W - 110), 420);
     const bx = (W - bw) / 2;
-    const by = 72;
+    const by = 100;
     ctx.save();
     ctx.textAlign = 'center';
     ctx.fillStyle = '#ffd9b3';
@@ -518,7 +518,7 @@
     const hp = 45 + n * 10;
     return {
       type: 'boss', x: W / 2, y: -130, vy: 95, r: 76, hp, maxhp: hp, score: 400 + n * 60,
-      t: 0, targetY: Math.max(155, H * 0.2), dir: Math.random() < 0.5 ? -1 : 1, speed: 62 + Math.min(30, n * 2),
+      t: 0, targetY: Math.max(185, H * 0.23), dir: Math.random() < 0.5 ? -1 : 1, speed: 62 + Math.min(30, n * 2),
       mode: 0, shootCd: 1.4, hitT: 0
     };
   }
